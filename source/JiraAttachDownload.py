@@ -35,9 +35,9 @@ HEADERS = {
 
 SSL_CONTEXT = ssl.create_default_context()
 
-# ======================
+# =====================
 # Helpers
-# ======================
+# =====================
 
 def my_logger(text_out):
     with open(LOG_FILE_PATH, "a") as f:
