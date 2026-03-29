@@ -1,0 +1,16 @@
+
+Processing FSIT-12345
+  Retry 1/5 after 2s (ERROR: HTTP Error 404: Not Found)
+  Retry 2/5 after 4s (ERROR: HTTP Error 404: Not Found)
+  Retry 3/5 after 8s (ERROR: HTTP Error 404: Not Found)
+  Retry 4/5 after 16s (ERROR: HTTP Error 404: Not Found)
+  Retry 5/5 after 32s (ERROR: HTTP Error 404: Not Found)
+  Failed FSIT-12345: Max retries exceeded
+
+Processing FSIT-12345
+  Retry 1/5 after 2s (ERROR: HTTP Error 404: Not Found)
+  Retry 2/5 after 4s (ERROR: HTTP Error 404: Not Found)
+  Retry 3/5 after 8s (ERROR: HTTP Error 404: Not Found)
+  Retry 4/5 after 16s (ERROR: HTTP Error 404: Not Found)
+  Retry 5/5 after 32s (ERROR: HTTP Error 404: Not Found)
+  Failed FSIT-12345: Max retries exceeded
